@@ -1,125 +1,59 @@
-.music-hero {
-  text-align: center;
-  padding: 2.75rem 1.5rem 2.25rem;
-  background: var(--glass);
-  backdrop-filter: blur(14px);
-  border: 1px solid var(--border);
-  border-radius: 28px;
-  box-shadow: 0 20px 50px rgba(20, 17, 36, 0.12);
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MDC Studio - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
 
-.equalizer {
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  gap: 0.4rem;
-  height: 64px;
-  margin-top: 1.25rem;
-}
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">MDC</span>
+      <span>MDC Studio</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
 
-.equalizer span {
-  width: 10px;
-  height: 16px;
-  border-radius: 999px;
-  background: linear-gradient(180deg, #ff2a85, #ff8a00, #00b4d8);
-  opacity: 0.45;
-  transform-origin: bottom;
-  transition: opacity 0.25s ease;
-}
+  <main>
+    <section class="hero">
+      <span class="pill">Creative Web Playground</span>
+      <h1>Build pages that feel <span class="gradient-text">alive</span>.</h1>
+      <p class="lead">
+        Vibrant gradients, glass cards, and clear typography—structured so visitors can
+        scan your work in seconds.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="contact.html">Start a Project</a>
+        <a class="btn ghost" href="about.html">Explore Story</a>
+      </div>
+    </section>
 
-.equalizer.is-playing span {
-  opacity: 1;
-  animation: eq-bounce 0.9s ease-in-out infinite alternate;
-}
+    <section class="features" aria-label="Highlights">
+      <article class="card accent-pink">
+        <h2>Bold Visuals</h2>
+        <p>Layered radial orbs and smooth CSS gradients replace harsh full-screen neon.</p>
+      </article>
+      <article class="card accent-cyan">
+        <h2>Readable Cards</h2>
+        <p>Translucent white panels protect contrast across phones, tablets, and desktops.</p>
+      </article>
+      <article class="card accent-amber">
+        <h2>Fast Navigation</h2>
+        <p>Shared header links connect every page in your multi-page HTML folder.</p>
+      </article>
+    </section>
+  </main>
 
-.equalizer.is-playing span:nth-child(2n) {
-  animation-duration: 0.65s;
-}
-
-.equalizer.is-playing span:nth-child(3n) {
-  animation-duration: 1.1s;
-}
-
-.equalizer.is-playing span:nth-child(4n) {
-  animation-duration: 0.8s;
-}
-
-@keyframes eq-bounce {
-  0% {
-    height: 14px;
-  }
-  50% {
-    height: 62px;
-  }
-  100% {
-    height: 24px;
-  }
-}
-
-.playlist {
-  display: grid;
-  gap: 1rem;
-  margin-top: 1.5rem;
-}
-
-.track-card {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  background: var(--glass);
-  backdrop-filter: blur(12px);
-  border: 1px solid var(--border);
-  border-left: 6px solid transparent;
-  border-radius: 22px;
-  padding: 1.2rem 1.4rem;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.track-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 30px rgba(20, 17, 36, 0.1);
-}
-
-.track-card.accent-pink {
-  border-left-color: #ff2a85;
-}
-
-.track-card.accent-cyan {
-  border-left-color: #0096c7;
-}
-
-.track-card.accent-amber {
-  border-left-color: #f59e0b;
-}
-
-.track-tag {
-  font-size: 0.78rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--muted);
-}
-
-.track-meta h2 {
-  margin: 0.2rem 0;
-  font-size: 1.2rem;
-}
-
-.track-meta p {
-  margin: 0;
-  color: var(--muted);
-}
-
-.track-card audio {
-  flex: 1 1 260px;
-  max-width: 420px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .equalizer.is-playing span {
-    animation: none;
-    height: 36px;
-  }
-}
+  <footer class="site-footer">
+    <p>&copy; 2026 MDC Studio</p>
+  </footer>
+</body>
+</html>
